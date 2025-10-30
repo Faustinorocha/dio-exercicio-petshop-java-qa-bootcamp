@@ -33,7 +33,9 @@ public class MaquinaPet {
             System.out.println("A capacidade de água da máquina está no máximo");
             return;
         }
+        System.out.println("Colocando...");
         this.agua += 5;
+        System.out.println("Foi colocado 5L de água, total máquina " + this.agua + "L");
     }
 
     public void addShampoo() {
@@ -41,7 +43,9 @@ public class MaquinaPet {
             System.out.println("A capacidade do shampoo da máquina está no máximo");
             return;
         }
+        System.out.println("Colocando...");
         this.shampoo += 2;
+        System.out.println("Foi colocado 2L de água, total máquina " + this.shampoo + "L");
     }
 
     public int getAgua() {

@@ -48,16 +48,16 @@ public class Main {
     public static void colocarAgua() {
         System.out.println("Tentando colocar água na máquina");
         maquinaPet.addAgua();
-        System.out.println("Colocando...");
-        System.out.println("Foi colocado 5L de água, total máquina " + maquinaPet.getAgua() + "L");
+
+
     }
 
     public static void colocarShampoo() {
+
         System.out.println("Tentando colocar shampoo na máquina");
         maquinaPet.addShampoo();
-        System.out.println("Colocando...");
-        System.out.println("Foi colocado 2L de água, total máquina " + maquinaPet.getShampoo() + "L");
-    }
+
+         }
 
     public static void inserirPetMaquina() {
         String nome = "";
